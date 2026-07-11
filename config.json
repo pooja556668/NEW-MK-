@@ -10,7 +10,7 @@
     "SUPPORT_ID_2"
   ],
   "adminInboxThreadID": "6567071300016227",
-  "prefix": "/",
+  "prefix": ".",
   "fcaOptions": {
     "forceLogin": false,
     "updatePresence": true,
@@ -24,7 +24,7 @@
     "autoReconnect": true,
     "userAgent": "Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 CrKey/1.54.250320"
   },
-  "botNickname": "FB Bot",
+  "botNickname": "mahi  noor",
   "commandEnabled": true,
   "eventEnabled": true,
   "announceImageChange": true,
@@ -60,7 +60,7 @@
   },
   "unsendReaction": "🖤",
   "apiKeys": {
-    "priyanshuApi": ""
+    "priyanshuApi": "apim_z4BQPdP8kQXn06N5VMpr6MT665eE6bRKbONT60_31BA"
   },
   "facebookToken": "",
   "spamBanSettings": {
