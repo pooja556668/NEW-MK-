@@ -74,7 +74,7 @@ async function sendReply({ api, message }) {
   const userName = profile.name || "User";
 
   return api.sendMessage({
-    body: `🥀${userName}😗, ${replyText}`,
+    body: `${userName}, ${replyText}`,
     mentions: [{ tag: userName, id: senderID }]
   }, threadID, undefined, messageID);
 }
@@ -84,7 +84,7 @@ module.exports = {
     name: "bot",
     description: "Quick reply when someone says bot",
     usage: "",
-    credit: "𝐏𝐫𝐢𝐲𝐚𝐧𝐬𝐡 𝐑𝐚𝐣𝐩𝐮𝐭",
+    credit: "mahi noor",
     hasPrefix: false,
     permission: "PUBLIC",
     cooldown: 1,
